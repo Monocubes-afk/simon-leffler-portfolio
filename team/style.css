@@ -122,6 +122,8 @@ footer a { color: var(--ink); }
 .packages { border-top: 1px solid var(--line); }
 .note a { color: inherit; }
 
+.photo-band-2 { grid-template-columns: 1fr 1fr; }
+
 @media (max-width: 900px) {
   .placement-photo, .placements .note { grid-column: auto; }
   .site-header { min-height: 78px; }
@@ -158,6 +160,7 @@ footer a { color: var(--ink); }
   .achievement-grid h3 { font-size: 23px; }
   .photo-band img { height: 84vw; }
   .photo-band figure:nth-child(2) { display: none; }
+  .photo-band-2 figure:nth-child(2) { display: block; }
   .goal-list article { grid-template-columns: 43px 1fr; }
   .goal-list h3 { font-size: 24px; }
   .partner-copy { padding: 58px 5%; }
